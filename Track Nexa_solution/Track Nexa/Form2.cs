@@ -14,5 +14,10 @@ namespace Track_Nexa
         {
             InitializeComponent();
         }
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
