@@ -19,5 +19,55 @@ namespace Track_Nexa
         {
 
         }
+
+        private void Reg_cliente_label_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void sub_label_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Label_correo_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void correo_box_f2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Label_nombre_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void box_nombre_f2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Label_rut_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void box_rut_f2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Label_telefono_f2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void box_telefono_f2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
