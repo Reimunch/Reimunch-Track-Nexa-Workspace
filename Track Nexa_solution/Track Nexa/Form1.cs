@@ -1,5 +1,4 @@
 using Microsoft.Data.SqlClient;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Track_Nexa
 {
@@ -92,17 +91,49 @@ namespace Track_Nexa
 
         private async void ingreso_btn_Click(object sender, EventArgs e)
         {
-            bool usuarioValido = await ValidarUsuarioAsync(
-                correo_box.Text,
-                contra_box.Text);
+            string usuario = correo_box.Text.Trim();
+            string contrasena = contra_box.Text;
 
-            if (usuarioValido)
+            if (string.IsNullOrWhiteSpace(usuario) || string.IsNullOrWhiteSpace(contrasena))
             {
-                MessageBox.Show("Inicio de sesión correcto.");
+                MessageBox.Show(
+                    "Ingresa el usuario y la contraseña.",
+                    "Datos incompletos",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+                return;
             }
-            else
+
+            try
             {
-                MessageBox.Show("Correo o contraseña incorrectos.");
+                bool usuarioValido = await ValidarUsuarioAsync(usuario, contrasena);
+
+                if (!usuarioValido)
+                {
+                    MessageBox.Show(
+                        "Correo o contraseña incorrectos.",
+                        "Inicio de sesión",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+                    return;
+                }
+
+                bool esAdministrador =
+                    usuario.Equals("admin", StringComparison.OrdinalIgnoreCase) &&
+                    contrasena == "admin";
+
+                Hide();
+                using Form7 menuPrincipal = new(esAdministrador);
+                menuPrincipal.ShowDialog(this);
+                Show();
+            }
+            catch (SqlException ex)
+            {
+                MessageBox.Show(
+                    $"No se pudo validar el usuario:\n\n{ex.Message}",
+                    "Error de conexión",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -113,8 +144,11 @@ namespace Track_Nexa
 
         private void button1_Click(object sender, EventArgs e)
         {
-            using Form2 formularioClientes = new();
-            formularioClientes.ShowDialog(this);
+            MessageBox.Show(
+                "Inicia sesión para acceder a la gestión de clientes.",
+                "Acceso restringido",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
     }
 }

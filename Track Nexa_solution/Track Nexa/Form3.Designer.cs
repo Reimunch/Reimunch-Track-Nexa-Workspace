@@ -39,11 +39,15 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(53, 61);
+            label1.Location = new Point(28, 49);
             label1.Name = "label1";
             label1.Size = new Size(72, 15);
             label1.TabIndex = 0;
             label1.Text = "Mis clientes:";
+            // 
+            // bindingSource1
+            // 
+            bindingSource1.CurrentChanged += bindingSource1_CurrentChanged;
             // 
             // dataGridViewClientes
             // 
@@ -51,17 +55,14 @@
             dataGridViewClientes.AllowUserToDeleteRows = false;
             dataGridViewClientes.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewClientes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewClientes.Location = new Point(53, 95);
+            dataGridViewClientes.Location = new Point(28, 67);
             dataGridViewClientes.Name = "dataGridViewClientes";
             dataGridViewClientes.ReadOnly = true;
             dataGridViewClientes.RowHeadersVisible = false;
             dataGridViewClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridViewClientes.Size = new Size(694, 300);
+            dataGridViewClientes.Size = new Size(721, 119);
             dataGridViewClientes.TabIndex = 1;
             // 
-            // bindingSource1
-            // 
-            bindingSource1.CurrentChanged += bindingSource1_CurrentChanged;
             // Form3
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -73,8 +74,8 @@
             Name = "Form3";
             Text = "Form3";
             Load += Form3_Load;
-            ((System.ComponentModel.ISupportInitialize)dataGridViewClientes).EndInit();
             ((System.ComponentModel.ISupportInitialize)bindingSource1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewClientes).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }

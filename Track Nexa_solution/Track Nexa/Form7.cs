@@ -10,8 +10,16 @@ namespace Track_Nexa
 {
     public partial class Form7 : Form
     {
+        private readonly bool _esAdministrador;
+
         public Form7()
+            : this(false)
         {
+        }
+
+        public Form7(bool esAdministrador)
+        {
+            _esAdministrador = esAdministrador;
             InitializeComponent();
         }
 
@@ -32,7 +40,8 @@ namespace Track_Nexa
 
         private void Clientes_btn_Click(object sender, EventArgs e)
         {
-
+            using Form2 formularioClientes = new(_esAdministrador);
+            formularioClientes.ShowDialog(this);
         }
 
         private void Agenda_btn_Click(object sender, EventArgs e)

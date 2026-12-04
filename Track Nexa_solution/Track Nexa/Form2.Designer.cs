@@ -6,6 +6,18 @@
         /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
+        private Label Reg_cliente_label_f2;
+        private Label sub_label_f2;
+        private Label Label_correo_f2;
+        private TextBox correo_box_f2;
+        private Label Label_nombre_f2;
+        private Label Label_rut_f2;
+        private Label Label_telefono_f2;
+        private TextBox box_nombre_f2;
+        private TextBox box_rut_f2;
+        private TextBox box_telefono_f2;
+        private Button guardar_cliente_btn_f2;
+        private Button cancelar_cliente_btn_f2;
 
         /// <summary>
         /// Clean up any resources being used.
@@ -28,10 +40,28 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
+            Reg_cliente_label_f2 = new Label();
+            sub_label_f2 = new Label();
+            Label_correo_f2 = new Label();
+            correo_box_f2 = new TextBox();
+            Label_nombre_f2 = new Label();
+            Label_rut_f2 = new Label();
+            Label_telefono_f2 = new Label();
+            box_nombre_f2 = new TextBox();
+            box_rut_f2 = new TextBox();
+            box_telefono_f2 = new TextBox();
+            guardar_cliente_btn_f2 = new Button();
+            cancelar_cliente_btn_f2 = new Button();
+            Ver_Clientes_btn = new Button();
+            dataGridViewClientes = new DataGridView();
+            bindingSource1 = new BindingSource(components);
+            Eliminar_registro_btn = new Button();
+            Modificar_registro_btn = new Button();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewClientes).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)bindingSource1).BeginInit();
             SuspendLayout();
             // 
-<<<<<<< Updated upstream
-=======
             // Reg_cliente_label_f2
             // 
             Reg_cliente_label_f2.AutoSize = true;
@@ -55,7 +85,7 @@
             // Label_correo_f2
             // 
             Label_correo_f2.AutoSize = true;
-            Label_correo_f2.Location = new Point(146, 148);
+            Label_correo_f2.Location = new Point(23, 136);
             Label_correo_f2.Name = "Label_correo_f2";
             Label_correo_f2.Size = new Size(110, 15);
             Label_correo_f2.TabIndex = 6;
@@ -65,7 +95,7 @@
             // correo_box_f2
             // 
             correo_box_f2.Cursor = Cursors.IBeam;
-            correo_box_f2.Location = new Point(146, 166);
+            correo_box_f2.Location = new Point(23, 154);
             correo_box_f2.Name = "correo_box_f2";
             correo_box_f2.PlaceholderText = "CorreoEjemplo@gmail.com";
             correo_box_f2.Size = new Size(306, 23);
@@ -75,7 +105,7 @@
             // Label_nombre_f2
             // 
             Label_nombre_f2.AutoSize = true;
-            Label_nombre_f2.Location = new Point(146, 207);
+            Label_nombre_f2.Location = new Point(23, 195);
             Label_nombre_f2.Name = "Label_nombre_f2";
             Label_nombre_f2.Size = new Size(110, 15);
             Label_nombre_f2.TabIndex = 7;
@@ -85,7 +115,7 @@
             // Label_rut_f2
             // 
             Label_rut_f2.AutoSize = true;
-            Label_rut_f2.Location = new Point(146, 264);
+            Label_rut_f2.Location = new Point(23, 252);
             Label_rut_f2.Name = "Label_rut_f2";
             Label_rut_f2.Size = new Size(30, 15);
             Label_rut_f2.TabIndex = 8;
@@ -95,7 +125,7 @@
             // Label_telefono_f2
             // 
             Label_telefono_f2.AutoSize = true;
-            Label_telefono_f2.Location = new Point(146, 319);
+            Label_telefono_f2.Location = new Point(23, 307);
             Label_telefono_f2.Name = "Label_telefono_f2";
             Label_telefono_f2.Size = new Size(58, 15);
             Label_telefono_f2.TabIndex = 9;
@@ -105,7 +135,7 @@
             // box_nombre_f2
             // 
             box_nombre_f2.Cursor = Cursors.IBeam;
-            box_nombre_f2.Location = new Point(146, 225);
+            box_nombre_f2.Location = new Point(23, 213);
             box_nombre_f2.Name = "box_nombre_f2";
             box_nombre_f2.PlaceholderText = "Nombres Apellidos";
             box_nombre_f2.Size = new Size(308, 23);
@@ -115,7 +145,7 @@
             // box_rut_f2
             // 
             box_rut_f2.Cursor = Cursors.IBeam;
-            box_rut_f2.Location = new Point(146, 282);
+            box_rut_f2.Location = new Point(23, 270);
             box_rut_f2.Name = "box_rut_f2";
             box_rut_f2.PlaceholderText = "12.345.678-9";
             box_rut_f2.Size = new Size(308, 23);
@@ -125,7 +155,7 @@
             // box_telefono_f2
             // 
             box_telefono_f2.Cursor = Cursors.IBeam;
-            box_telefono_f2.Location = new Point(144, 337);
+            box_telefono_f2.Location = new Point(21, 325);
             box_telefono_f2.Name = "box_telefono_f2";
             box_telefono_f2.PlaceholderText = "+56998765432";
             box_telefono_f2.Size = new Size(308, 23);
@@ -135,7 +165,7 @@
             // guardar_cliente_btn_f2
             // 
             guardar_cliente_btn_f2.Cursor = Cursors.Hand;
-            guardar_cliente_btn_f2.Location = new Point(144, 387);
+            guardar_cliente_btn_f2.Location = new Point(37, 386);
             guardar_cliente_btn_f2.Name = "guardar_cliente_btn_f2";
             guardar_cliente_btn_f2.Size = new Size(126, 40);
             guardar_cliente_btn_f2.TabIndex = 13;
@@ -146,7 +176,7 @@
             // cancelar_cliente_btn_f2
             // 
             cancelar_cliente_btn_f2.Cursor = Cursors.Hand;
-            cancelar_cliente_btn_f2.Location = new Point(311, 387);
+            cancelar_cliente_btn_f2.Location = new Point(204, 386);
             cancelar_cliente_btn_f2.Name = "cancelar_cliente_btn_f2";
             cancelar_cliente_btn_f2.Size = new Size(126, 40);
             cancelar_cliente_btn_f2.TabIndex = 14;
@@ -154,19 +184,88 @@
             cancelar_cliente_btn_f2.UseVisualStyleBackColor = true;
             cancelar_cliente_btn_f2.Click += cancelar_cliente_btn_f2_Click;
             // 
->>>>>>> Stashed changes
+            // Ver_Clientes_btn
+            // 
+            Ver_Clientes_btn.Location = new Point(392, 352);
+            Ver_Clientes_btn.Name = "Ver_Clientes_btn";
+            Ver_Clientes_btn.Size = new Size(100, 74);
+            Ver_Clientes_btn.TabIndex = 15;
+            Ver_Clientes_btn.Text = "Ver clientes";
+            Ver_Clientes_btn.UseVisualStyleBackColor = true;
+            Ver_Clientes_btn.Click += Ver_Clientes_btn_Click;
+            // 
+            // dataGridViewClientes
+            // 
+            dataGridViewClientes.AllowUserToAddRows = false;
+            dataGridViewClientes.AllowUserToDeleteRows = false;
+            dataGridViewClientes.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewClientes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewClientes.Location = new Point(361, 110);
+            dataGridViewClientes.Name = "dataGridViewClientes";
+            dataGridViewClientes.ReadOnly = true;
+            dataGridViewClientes.RowHeadersVisible = false;
+            dataGridViewClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dataGridViewClientes.Size = new Size(412, 236);
+            dataGridViewClientes.TabIndex = 16;
+            dataGridViewClientes.SelectionChanged += dataGridViewClientes_SelectionChanged;
+            // 
+            // Eliminar_registro_btn
+            // 
+            Eliminar_registro_btn.Location = new Point(659, 352);
+            Eliminar_registro_btn.Name = "Eliminar_registro_btn";
+            Eliminar_registro_btn.Size = new Size(100, 74);
+            Eliminar_registro_btn.TabIndex = 17;
+            Eliminar_registro_btn.Text = "Eliminar registro";
+            Eliminar_registro_btn.UseVisualStyleBackColor = true;
+            Eliminar_registro_btn.Click += Eliminar_registro_btn_Click;
+            // 
+            // Modificar_registro_btn
+            // 
+            Modificar_registro_btn.Location = new Point(527, 352);
+            Modificar_registro_btn.Name = "Modificar_registro_btn";
+            Modificar_registro_btn.Size = new Size(100, 74);
+            Modificar_registro_btn.TabIndex = 18;
+            Modificar_registro_btn.Text = "Modificar registro";
+            Modificar_registro_btn.UseVisualStyleBackColor = true;
+            Modificar_registro_btn.Click += Modificar_registro_btn_Click;
+            // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LightPink;
             ClientSize = new Size(800, 450);
+            Controls.Add(Modificar_registro_btn);
+            Controls.Add(Eliminar_registro_btn);
+            Controls.Add(dataGridViewClientes);
+            Controls.Add(Ver_Clientes_btn);
+            Controls.Add(cancelar_cliente_btn_f2);
+            Controls.Add(guardar_cliente_btn_f2);
+            Controls.Add(box_telefono_f2);
+            Controls.Add(box_rut_f2);
+            Controls.Add(box_nombre_f2);
+            Controls.Add(Label_telefono_f2);
+            Controls.Add(Label_rut_f2);
+            Controls.Add(Label_nombre_f2);
+            Controls.Add(correo_box_f2);
+            Controls.Add(Label_correo_f2);
+            Controls.Add(sub_label_f2);
+            Controls.Add(Reg_cliente_label_f2);
             Name = "Form2";
             Text = "Form2";
             Load += Form2_Load;
+            ((System.ComponentModel.ISupportInitialize)dataGridViewClientes).EndInit();
+            ((System.ComponentModel.ISupportInitialize)bindingSource1).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Button Ver_Clientes_btn;
+        private DataGridView dataGridViewClientes;
+        private BindingSource bindingSource1;
+        private Button Eliminar_registro_btn;
+        private Button Modificar_registro_btn;
     }
 }

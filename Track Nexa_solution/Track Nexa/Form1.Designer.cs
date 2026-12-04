@@ -45,12 +45,8 @@
             // 
             // ingreso_btn
             // 
-<<<<<<< Updated upstream
-            ingreso_btn.Location = new Point(258, 364);
-=======
             ingreso_btn.Cursor = Cursors.Hand;
             ingreso_btn.Location = new Point(152, 364);
->>>>>>> Stashed changes
             ingreso_btn.Name = "ingreso_btn";
             ingreso_btn.Size = new Size(200, 34);
             ingreso_btn.TabIndex = 1;
@@ -60,11 +56,7 @@
             // 
             // correo_box
             // 
-<<<<<<< Updated upstream
-            correo_box.CharacterCasing = CharacterCasing.Upper;
-=======
             correo_box.Cursor = Cursors.IBeam;
->>>>>>> Stashed changes
             correo_box.Location = new Point(152, 239);
             correo_box.Name = "correo_box";
             correo_box.Size = new Size(306, 23);
