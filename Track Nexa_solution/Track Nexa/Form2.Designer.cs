@@ -252,7 +252,7 @@
             Controls.Add(sub_label_f2);
             Controls.Add(Reg_cliente_label_f2);
             Name = "Form2";
-            Text = "Form2";
+            Text = "Registrar cliente";
             Load += Form2_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridViewClientes).EndInit();
             ((System.ComponentModel.ISupportInitialize)bindingSource1).EndInit();

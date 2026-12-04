@@ -59,14 +59,18 @@
             correo_box.Cursor = Cursors.IBeam;
             correo_box.Location = new Point(152, 239);
             correo_box.Name = "correo_box";
+            correo_box.PlaceholderText = "CorreoEjemplo@gmail.com";
             correo_box.Size = new Size(306, 23);
             correo_box.TabIndex = 2;
             correo_box.TextChanged += correo_box_TextChanged;
             // 
             // contra_box
             // 
+            contra_box.Cursor = Cursors.IBeam;
             contra_box.Location = new Point(152, 319);
             contra_box.Name = "contra_box";
+            contra_box.PasswordChar = '*';
+            contra_box.PlaceholderText = "**********";
             contra_box.Size = new Size(306, 23);
             contra_box.TabIndex = 3;
             contra_box.TextChanged += contra_box_TextChanged;
@@ -171,7 +175,7 @@
             Controls.Add(correo_box);
             Controls.Add(ingreso_btn);
             Name = "correo_label";
-            Text = "Form1";
+            Text = "Login";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
