@@ -15,7 +15,32 @@ namespace Track_Nexa
             InitializeComponent();
         }
 
-        private void Form4_Load(object sender, EventArgs e)
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void Ingresar_reporte_btn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Modificar_reporte_btn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Actualizar_reporte_btn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Eliminar_reporte_btn_Click(object sender, EventArgs e)
         {
 
         }

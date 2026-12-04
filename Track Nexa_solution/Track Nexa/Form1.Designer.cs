@@ -36,12 +36,17 @@
             Title_label = new Label();
             sub_label1 = new Label();
             sub_label2 = new Label();
+            button1 = new Button();
+            pictureBox1 = new PictureBox();
+            pictureBox2 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // ingreso_btn
             // 
             ingreso_btn.Cursor = Cursors.Hand;
-            ingreso_btn.Location = new Point(258, 364);
+            ingreso_btn.Location = new Point(152, 364);
             ingreso_btn.Name = "ingreso_btn";
             ingreso_btn.Size = new Size(200, 34);
             ingreso_btn.TabIndex = 1;
@@ -51,7 +56,6 @@
             // 
             // correo_box
             // 
-            correo_box.CharacterCasing = CharacterCasing.Upper;
             correo_box.Cursor = Cursors.IBeam;
             correo_box.Location = new Point(152, 239);
             correo_box.Name = "correo_box";
@@ -123,12 +127,45 @@
             sub_label2.Text = "Plataforma para administrar tu centro de estética";
             sub_label2.Click += sub_label2_Click;
             // 
+            // button1
+            // 
+            button1.Location = new Point(425, 364);
+            button1.Name = "button1";
+            button1.Size = new Size(168, 34);
+            button1.TabIndex = 9;
+            button1.Text = "Ir al ingreso de clientes ";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.track;
+            pictureBox1.Location = new Point(-825, 49);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(100, 50);
+            pictureBox1.TabIndex = 10;
+            pictureBox1.TabStop = false;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = Properties.Resources.track;
+            pictureBox2.Location = new Point(25, -3);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(229, 88);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 11;
+            pictureBox2.TabStop = false;
+            pictureBox2.Click += pictureBox2_Click;
+            // 
             // correo_label
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LightPink;
             ClientSize = new Size(800, 450);
+            Controls.Add(pictureBox2);
+            Controls.Add(pictureBox1);
+            Controls.Add(button1);
             Controls.Add(sub_label2);
             Controls.Add(sub_label1);
             Controls.Add(Title_label);
@@ -140,6 +177,8 @@
             Name = "correo_label";
             Text = "Login";
             Load += Form1_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -153,5 +192,8 @@
         private Label Title_label;
         private Label sub_label1;
         private Label sub_label2;
+        private Button button1;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox2;
     }
 }
